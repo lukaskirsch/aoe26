@@ -1,3 +1,4 @@
+import gc
 import math
 import sys
 from collections import defaultdict
@@ -110,6 +111,7 @@ def solve(lines):
 
 
 if __name__ == "__main__":
+    gc.disable()
     print("Go!", flush=True)
 
     lines = sys.stdin.read().split()
