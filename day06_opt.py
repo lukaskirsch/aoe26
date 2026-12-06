@@ -4,15 +4,15 @@ from collections import defaultdict
 
 
 def solve(lines):
-    graph = defaultdict(set)
+    graph = defaultdict(list)
 
     for line in lines:
         node, edges = line.split("-")
         neighbours = graph[node]
         edges = edges.split(",")
         for edge in edges:
-            neighbours.add(edge)
-            graph[edge].add(node)
+            neighbours.append(edge)
+            graph[edge].append(node)
 
     # OLD PART 1
     """ 
