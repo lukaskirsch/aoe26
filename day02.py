@@ -1,4 +1,4 @@
-from pathlib import Path
+import sys
 
 WAYPOINTS = {"r": 0, "o": 1, "y": 2, "g": 3, "b": 4, "v": 5}
 FURTHEST_FIRST = "rvbgyo"
@@ -22,5 +22,5 @@ def solve(program):
 
 if __name__ == "__main__":
     print("Go!", flush=True)
-    program = (Path(__file__).parent / "input" / "day02.txt").read_text().strip()
+    program = sys.stdin.read().strip()
     print(*solve(program))
